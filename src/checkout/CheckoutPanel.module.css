@@ -1,0 +1,14 @@
+.panel {
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+}
+
+.total {
+  color: var(--color-blue);
+  font-size: var(--font-size-lg);
+}
+
+.link {
+  color: var(--color-blue);
+  padding: var(--space-2) var(--space-3);
+}

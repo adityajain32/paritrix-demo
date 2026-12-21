@@ -10,6 +10,7 @@
   --color-accent-hover: #183fae;
   --color-sale: #e5481b;
   --color-success: #1a7f4b;
+  --color-blue: var(--color-accent); /* Deprecated: use --color-accent */
 
   /* Spacing */
   --space-1: 4px;
